@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/main-topics"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/simple-setup-ts-node-dev"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/simple-setup-tsx"
+    schedule:
+      interval: "daily"
